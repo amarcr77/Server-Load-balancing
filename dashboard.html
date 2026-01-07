@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Load Balancer Dashboard</title>
+</head>
+<body>
+    <h2>Server Load Dashboard</h2>
+
+    <p>Total Requests: {{ total }}</p>
+
+    <table border="1">
+        <tr>
+            <th>Server</th>
+            <th>Requests</th>
+        </tr>
+        {% for server, count in stats.items() %}
+        <tr>
+            <td>{{ server }}</td>
+            <td>{{ count }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
